@@ -1,6 +1,6 @@
 BLiP Chat Widget supports two different user authentication types. It's possible to define which authentication method BLiP Chat will use to identify your clients. 
 
-* GUEST (default) - Users will receive a guest account to interact with the chatbot. A guest account expire after 24 hours. **In this mode the users have not message history.**
+* GUEST (default) - Users will receive a guest account to interact with the chatbot. A guest account expire after 30 days. **In this mode the users have not message history.**
 * DEV_AUTH - Users will receive an account identified by the developer to interact with the chatbot. Any user is identified by two parameters `userIdentity` and `userPassword`. In order to update any other information about the user use the `withAccount` method (you can use any property defined [here](https://docs.blip.ai/#contacts) ). **In this mode the users have message history.**
 
 To define DEV_AUTH user authentication type use the `withAuth` method on builder object. 
